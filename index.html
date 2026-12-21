@@ -14,24 +14,24 @@
         </div>
 
             <div class="flex gap-10">
-                <a href="">Home</a>
-                <a href="">About</a>
-                <a href="">Services</a>
-                <a href="">Plans</a>
-                <a href="">Drop</a>
+                <a href="" class="hidden md:block">Home</a>
+                <a href="" class="hidden md:block">About</a>
+                <a href="" class="hidden md:block">Services</a>
+                <a href="" class="hidden md:block">Plans</a>
+                <a href="" class="hidden md:block">Drop</a>
                 <i class="fa-solid fa-square-caret-down bg-white text-black"></i>
-                <a href="">Contact</a>
-                <div class="flex justify-center items-center bg-green-400 rounded-full p-3 text-white">
+                <a href="" class="hidden md:block">Contact</a>
+                <div class="flex justify-center items-center bg-green-400 rounded-full p-3 text-white hidden md:block">
                     <i class="fa-brands fa-facebook"></i>
                 </div>
-                <div class="flex justify-center items-center bg-green-400 rounded-full p-3 text-white">
+                <div class="flex justify-center items-center bg-green-400 rounded-full hidden md:block p-3 text-white">
                     <i class="fa-brands fa-twitter"></i>
                 </div>
             </div>
         </nav>
-        <main class="bg-[url('./asset/man_holding_tablet.jpg')] bg-cover bg-no-reapeat h-[200] w-full bg-center">
-            <section class="p-8 w-1/2">
-                 <h1 class="text-7xl">Best <span class="text-green-400"> Broadband</span> Internet Plans For You</h1>
+        <main class="bg-[url('./asset/man_holding_tablet.jpg')] bg-cover bg-no-reapeat md:h-[200] w-full bg-center">
+            <section class="p-8 md:w-1/2">
+                 <h1 class="text-3xl md:text-7xl">Best <span class="text-green-400"> Broadband</span> Internet Plans For You</h1>
                  <p class="mt-7">Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque vel fugit, porro aperiam officia quae architecto nostrum 
                      molestias itaque! Dolor dolorum autem quas ipsam maiores, 
                      laborum voluptates fuga neque distinctio!
@@ -42,7 +42,7 @@
                      <h5>Lorem ipsum dolor sit amet.</h5>
                  </div>
  
-                 <div class="mt- flex gap-4">
+                 <div class="mt-7 flex gap-4">
                      <i class="fa-solid fa-wifi text-green-400"></i>
                      <h5>Lorem ipsum dolor sit amet.</h5>
                  </div>
@@ -50,5 +50,51 @@
                  <button class="mt-5 shadow-2xl shadow-green-400 bg-black text-white p-3">View Plans</button>
             </section>
         </main>
+
+        <section class="flex flex-col md:flex-row">
+            <div class="flex gap-5 items-center flex-col md:w-[33%] p-3 text-white bg-black">
+                <i class="flex fa-solid fa-gauge text-green-400 text-5xl "></i>
+                <h3>Download 1 GBPS</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores blanditiis expedita, obcaecati
+                     reiciendis cupiditate sapiente aliquid eligendi quod voluptatum accusantium neque illo, 
+                     veniam maxime nemo officiis nostrum tenetur assumenda sit!
+                </p>
+            </div>
+
+            <div class="flex gap-5 items-center flex-col md:w-[33%] p-3 text-white bg-gray-500">
+                <i class="fa-solid fa-clock text-green-400 text-5xl"></i>
+                <h3>99% Internet Uptime</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores blanditiis expedita, obcaecati
+                     reiciendis cupiditate sapiente aliquid eligendi quod voluptatum accusantium neque illo, 
+                     veniam maxime nemo officiis nostrum tenetur assumenda sit!
+                </p>
+            </div>
+
+            <div class="flex gap-5 items-center flex-col md:w-[33%] border p-3 text-black bg-white">
+                <i class="fa-regular fa-headphones text-green-400 text-5xl"></i>
+                <h3>24/7 Support</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores blanditiis expedita, obcaecati
+                     reiciendis cupiditate sapiente aliquid eligendi quod voluptatum accusantium neque illo, 
+                     veniam maxime nemo officiis nostrum tenetur assumenda sit!
+                </p>
+            </div>
+        </section>
+
+        <section class="flex flex-col md:flex-row p-30 items-center">
+            <article class="p-3 md:w-[60%]">
+                <h5 class="text-xl">About US</h5>
+                <h2 class="text-6xl mt-5">We are top internet service company</h2>
+                <p class="mt-7">Lorem ipsum dolor sit amet consectetur adipisicing elit. Non sed accusantium aut dolores inventore architecto modi cupiditate eligendi corporis, illum illo culpa.  Reiciendis, molestias. Illum voluptatum quisquam ad veritatis dolorem.</p>
+                <p class="mt-7">Lorem ipsum dolor sit amet consectetur elit. Non sed accusantium aut dolores  architecto eligendi corporis, illum illo culpa. Reiciendis, molestias. italodamina tomcolindo itatis dolorem.</p>
+                <div class="mt-7">
+                    <button class="text-white shadow-2xl shadow-md shadow-green-400 bg-black px-6 py-3">Learn More</button>
+                </div>
+            </article>
+
+            <article class=" mt-7 md:w-[40%]">
+                <img src="asset/computer_mouse.jpg" alt="computer_mouse" class=" h-50 w-50 md:h-130 md:w-130  md:rounded-full">
+            </article>
+
+        </section>
 </body>
 </html>
